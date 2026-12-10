@@ -1,0 +1,37 @@
+# Terraform working directories
+terraform/.terraform/
+terraform/**/.terraform/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Terraform plans and logs
+*.tfplan
+*.plan
+crash.log
+crash.*.log
+.terraform.tfstate.lock.info
+
+# Local variable files
+*.tfvars
+*.auto.tfvars
+
+# Archives and exported files
+terraform-source.txt
+*.rar
+*.zip
+
+# Private keys and certificates
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Environment files
+.env
+.env.*
+
+# OS files
+Thumbs.db
+.DS_Store

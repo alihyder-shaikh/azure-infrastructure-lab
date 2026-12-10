@@ -1,0 +1,7 @@
+#cloud-config
+package_update: true
+packages:
+  - nginx
+runcmd:
+  - 'echo "<h1>portal-dev Linux (nginx)</h1><p>Host: $(hostname)</p>" > /var/www/html/index.html'
+  - systemctl enable --now nginx
